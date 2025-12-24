@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <style>
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif; margin: 0; background: #f0f3f5; color: #333; }
+        
+        /* 顶部绿色区域 */
+        .top-bar { background: #006b3e; color: white; padding: 30px 20px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .top-bar h1 { margin: 0; font-size: 22px; letter-spacing: 2px; }
+        
+        /* 功能按钮区 */
+        .menu-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 20px; background: white; margin-bottom: 10px; }
+        .menu-item { text-align: center; cursor: pointer; }
+        .icon-circle { width: 50px; height: 50px; background: #e8f5e9; border-radius: 15px; margin: 0 auto 8px; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+        .menu-item span { font-size: 12px; color: #666; }
+
+        /* 内容版块样式 */
+        .section { background: white; margin-top: 10px; padding: 15px; }
+        .section-title { font-weight: bold; font-size: 16px; border-left: 4px solid #006b3e; padding-left: 10px; margin-bottom: 15px; display: flex; justify-content: space-between; }
+        
+        /* 失物招领简易列表 */
+        .lost-item { border-bottom: 1px solid #eee; padding: 10px 0; display: flex; justify-content: space-between; align-items: center; }
+        .lost-item:last-child { border-bottom: none; }
+        .tag-found { background: #e1f5fe; color: #0288d1; padding: 2px 6px; border-radius: 4px; font-size: 11px; margin-right: 5px; }
+        .tag-lost { background: #fff3e0; color: #f57c00; padding: 2px 6px; border-radius: 4px; font-size: 11px; margin-right: 5px; }
+        
+        /* 底部导航模拟 */
+        .tab-bar { position: fixed; bottom: 0; width: 100%; height: 55px; background: white; display: flex; border-top: 1px solid #ddd; }
+        .tab-item { flex: 1; text-align: center; padding: 8px; color: #999; font-size: 12px; }
+        .tab-item.active { color: #006b3e; }
+    </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <h1>安徽农业大学生活助手</h1>
+</div>
+
+<div class="menu-grid">
+    <div class="menu-item" onclick="alert('即将跳转教务系统')">
+        <div class="icon-circle">📖</div><span>教务处</span>
+    </div>
+    <div class="menu-item" onclick="alert('校历加载中')">
+        <div class="icon-circle">📅</div><span>校历</span>
+    </div>
+    <div class="menu-item" onclick="alert('打开校园地图')">
+        <div class="icon-circle">🗺️</div><span>地图</span>
+    </div>
+    <div class="menu-item" onclick="alert('图书馆预约')">
+        <div class="icon-circle">🏛️</div><span>图书馆</span>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">
+        最新失物招领 <small style="color:#006b3e; font-weight:normal" onclick="alert('发布功能开发中')">我要发布+</small>
+    </div>
+    <div class="lost-item">
+        <div><span class="tag-found">招领</span>校园卡(张*)</div>
+        <small style="color:#999">一教 10:30</small>
+    </div>
+    <div class="lost-item">
+        <div><span class="tag-lost">寻物</span>蓝色雨伞</div>
+        <small style="color:#999">二食堂 12:10</small>
+    </div>
+    <div class="lost-item">
+        <div><span class="tag-found">招领</span>机械钥匙</div>
+        <small style="color:#999">操场 08:45</small>
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">校园动态</div>
+    <p style="font-size: 14px; color:#666;">[通知] 2025届毕业生图像采集工作安排...</p>
+    <p style="font-size: 14px; color:#666;">[讲座] 智慧农业前沿论坛：生物中心三楼...</p>
+</div>
+
+<div class="tab-bar">
+    <div class="tab-item active">🏠<br>首页</div>
+    <div class="tab-item">🔍<br>失物</div>
+    <div class="tab-item">👤<br>我的</div>
+</div>
+
+</body>
+</html>
